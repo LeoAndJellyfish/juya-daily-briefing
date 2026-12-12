@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> 本仓库已整合迁移至统一技能仓库 **[LeoAndJellyfish/agent-skills](https://github.com/LeoAndJellyfish/agent-skills)**（当前路径：[`skills/juya-daily-briefing`](https://github.com/LeoAndJellyfish/agent-skills/tree/main/skills/juya-daily-briefing)）。后续更新与统一安装请前往新仓库，本仓库已归档为只读。
+
 # Juya Daily Briefing
 
 一个可复用的 Agent Skill：读取橘鸦 Juya AI 早报文字版、按期号去重、核对原始来源，并生成中文新闻精选。与 Juya 官方无隶属关系。
